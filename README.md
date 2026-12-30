@@ -1,3 +1,7 @@
+> **This is an earlier project.** This repository holds the 2025 Telegram bot.
+> KheAI today is a web app for people who work for themselves in Malaysia: it shows what's safe to spend, counting customers who pay late.
+> See [kheai.com](https://kheai.com/) and [what KheAI is now](https://kheai.com/about).
+
 # kheAI: Chat-based AI Accounting for Smarter Liquidity & Bitcoin Treasury 
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
